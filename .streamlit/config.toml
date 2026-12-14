@@ -1,0 +1,11 @@
+[server]
+showEmailPrompt = false
+address = "127.0.0.1"
+[browser]
+gatherUsageStats = false
+[theme]
+base = "light"
+primaryColor = "#17674e"
+backgroundColor = "#f7f8f5"
+secondaryBackgroundColor = "#edf1ed"
+textColor = "#1b302b"

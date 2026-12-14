@@ -1,0 +1,5 @@
+streamlit>=1.50,<2
+playwright>=1.50,<2
+yt-dlp>=2025.1
+faster-whisper>=1.2,<2
+numpy>=1.24
